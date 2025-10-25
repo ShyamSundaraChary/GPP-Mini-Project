@@ -1,6 +1,6 @@
 ### Project: Online Retail Customer Analytics & Purchase Prediction
 
-This project performs customer segmentation using RFM analysis and K-Means clustering on an online retail dataset.
+This project performs customer segmentation using RFM analysis and K-Means clustering on an online retail dataset is requierd.
 
 ### Dependencies
 
